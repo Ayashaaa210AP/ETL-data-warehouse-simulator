@@ -1,0 +1,5 @@
+{
+  "name": "ETL Data Warehouse Simulator",
+  "description": "An interactive web application demonstrating the Extract, Transform, Load (ETL) process. Users can generate raw data using the Gemini API, watch it get transformed into a structured format, and see it loaded into a simulated data warehouse table.",
+  "requestFramePermissions": []
+}
